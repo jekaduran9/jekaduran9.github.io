@@ -28,7 +28,7 @@ const customCovers: Record<string, any> = {
 
 <BaseLayout title={lang === 'es' ? 'Product Designer & UX/UI Designer' : 'Product Designer & UX/UI Designer'}>
 	<!-- Hero Section -->
-	<section class="relative w-full h-screen flex flex-col justify-between overflow-hidden">
+	<section class="relative w-full h-[calc(100svh-5rem)] flex flex-col justify-between overflow-hidden">
 		<div class="absolute inset-0 z-0 bg-[#1a2022]">
 			<div class="hero-photo absolute inset-y-0 left-1/2 -translate-x-1/2 h-full aspect-square">
 				<img
@@ -42,24 +42,24 @@ const customCovers: Record<string, any> = {
 		</div>
 
 		<!-- Marquee Section -->
-		<div class="relative z-10 w-full pt-36 md:pt-44 pb-6 overflow-hidden select-none pointer-events-none mix-blend-difference opacity-85">
+		<div class="relative z-10 w-full pt-[13svh] md:pt-[calc(0.55*(100svh-5rem))] pb-6 overflow-hidden select-none pointer-events-none mix-blend-difference opacity-85 md:opacity-100">
 			<div class="flex whitespace-nowrap animate-marquee">
 				{[...Array(6)].map((_) => (
-					<h1 class="text-7xl md:text-[11rem] font-bold tracking-tighter text-white px-8 flex items-center">
+					<h1 class="text-5xl md:text-[11rem] font-bold tracking-tighter text-white px-8 flex items-center">
 						{t('hero.title')}<svg class="ml-4 md:ml-8 w-12 h-12 md:w-32 md:h-32 shrink-0 text-[#E0A4B0] mix-blend-normal blur-none" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 1.5 C16.6 11.2 20.8 15.4 30.5 16 C20.8 16.6 16.6 20.8 16 30.5 C15.4 20.8 11.2 16.6 1.5 16 C11.2 15.4 15.4 11.2 16 1.5 Z"/></svg>
 					</h1>
 				))}
 			</div>
 		</div>
 
-		<div class="relative z-10 max-w-7xl mx-auto px-6 w-full pb-20 flex flex-col md:flex-row justify-between items-center md:items-end gap-12">
+		<div class="relative z-10 max-w-7xl mx-auto px-6 w-full pb-8 md:pb-10 flex flex-col md:flex-row justify-between items-center md:items-end gap-6 md:gap-12">
 			<div class="order-2 md:order-1">
-				<a href="#projects" class="inline-block border-2 border-white text-white px-10 py-5 text-sm font-bold uppercase tracking-[0.2em] rounded-full hover:bg-[#E0A4B0] hover:border-[#E0A4B0] transition-all duration-500">
+				<a href="#projects" class="inline-block border-2 border-white text-white px-10 py-5 text-sm md:px-8 md:py-4 md:text-xs font-bold uppercase tracking-[0.2em] rounded-full hover:bg-[#E0A4B0] hover:border-[#E0A4B0] transition-all duration-500">
 					{t('hero.cta')}
 				</a>
 			</div>
 			<div class="max-w-xl text-center md:text-right order-1 md:order-2">
-				<p class="text-2xl md:text-3xl text-white font-medium mb-4 leading-tight drop-shadow-lg">
+				<p class="text-2xl md:text-2xl text-white font-medium mb-4 md:mb-0 leading-tight drop-shadow-lg">
 					{t('hero.subtitle')}
 				</p>
 			</div>
