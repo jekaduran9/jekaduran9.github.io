@@ -28,7 +28,7 @@ AVIT es un producto de inversión del mercado de valores de Costa Rica. Cuando e
 
 ## el contexto
 
-Mi rol es de Product Designer con el sombrero puesto en dos cosas a la vez: el sistema de diseño y el prototipado. AVIT es mobile first, para Costa Rica, y buena parte de sus flujos son innegociables porque los pide la regulación —lo que hace que cada decisión de diseño tenga poco margen y mucho peso.
+Soy Product Designer y me encargo de dos cosas: el sistema de diseño y el prototipado. AVIT es mobile first, está pensado para Costa Rica, y muchos de sus flujos no se pueden cambiar porque los exige la regulación. Eso deja poco margen en cada decisión de diseño, y hace que cada una cuente más.
 
 <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-black/5 border border-black/5 my-12">
     <div class="bg-[#F9F8F3] p-8 md:p-10">

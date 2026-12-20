@@ -28,7 +28,7 @@ AVIT is an investment product for the Costa Rican stock market. When I joined, i
 
 ## the context
 
-My role is Product Designer wearing two hats at once: the design system and the prototyping. AVIT is mobile first, built for Costa Rica, and a good share of its flows are non-negotiable because regulation requires them — which leaves every design decision with little room and a lot of weight.
+I'm the Product Designer, and I look after two things: the design system and the prototyping. AVIT is mobile first, built for Costa Rica, and many of its flows can't change because regulation requires them. That leaves little room in each design decision, and makes each one count for more.
 
 <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-black/5 border border-black/5 my-12">
     <div class="bg-[#F9F8F3] p-8 md:p-10">
